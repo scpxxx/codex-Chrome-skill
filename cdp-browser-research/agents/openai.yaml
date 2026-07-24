@@ -1,0 +1,7 @@
+interface:
+  display_name: "CDP Browser Research"
+  short_description: "Research live sites through local Chrome CDP."
+  default_prompt: "Use $cdp-browser-research to research a website with a dedicated local Chrome CDP profile."
+
+policy:
+  allow_implicit_invocation: true
